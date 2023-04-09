@@ -1,0 +1,4 @@
+This device's or project's function is supposed to be a simple security device. It device consists of two parts where one acts as the trigger device and the other part acts as the alerting device. The trigger device uses the HC-SR501 PIR Motion Sensor which will output a 1 based if it detects motion. So if the motion sensor detects motion it will send a 1 to the Arduino which will cause the transmitter to output a certain sequence to be read by the alerting device. The alerting device reads this sequence using the receiver and if it's correct will turn the LED on and cause the alarm or piezo buzzer to sound. A video demonstration shown below of an explanation of the device and demonstrating it.
+
+Video Link:
+https://youtube.com/shorts/mc3sk2am7jg?feature=share
