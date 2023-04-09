@@ -1,12 +1,12 @@
 ## Parts List
 Here is the list of parts you will need. For the most part, you can use any RF transmitter and receiver as long as it used ASK communication. I have provided links to the motion sensor, RF transmitter, and RF receiver that I used.
 
-2x Arduino Rev3
-1x HC-SR501 PIR Motion Sensor: https://www.amazon.com/gp/product/B0897BMKR3/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1
-1x FS1000A RF Transmitter and Receiver: https://www.amazon.com/gp/product/B01H2D2RH6/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1
-1x Piezo buzzer
-1x 220 Ohm Resistor
-1x LED
+* 2x Arduino Rev3
+* 1x HC-SR501 PIR Motion Sensor: https://www.amazon.com/gp/product/B0897BMKR3/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1
+* 1x FS1000A RF Transmitter and Receiver: https://www.amazon.com/gp/product/B01H2D2RH6/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1
+* 1x Piezo buzzer
+* 1x 220 Ohm Resistor
+* 1x LED
 
 
 
