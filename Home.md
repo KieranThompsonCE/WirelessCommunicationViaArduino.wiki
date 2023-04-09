@@ -3,6 +3,6 @@ The point of this project was to create something simple to understand the RF wi
 
 These next pages will show the following:
 * Explanation of the RF Transmitter and Receiver
+* General explanation of the device with a video demo
 * Parts list and I/O Pin hook up to Arduino
-* General explanation of the device and code
-* Video Demo
+* General explanation of the code
