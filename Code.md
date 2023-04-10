@@ -7,7 +7,7 @@ This first part is for checking if the motion detector is outputting a 1 where i
 
 ![image](https://user-images.githubusercontent.com/124391869/230803943-00698ba4-875c-46de-9331-243c2315d71c.png)
 
-This next part is the sequence we send for the receiver to read. The transmitter outputs the signal HIGH-HIGH-LOW-LOW-HIGH-LOW-HIGH-HIGH where each signal lasts for DELAY_LEN which is 50 ms. The built-in LED will turn on and off depending on the sequence being high or low.
+This next part is the sequence we send for the receiver to read. The transmitter outputs the signal HIGH-HIGH-LOW-LOW-HIGH-LOW-HIGH-HIGH where each signal lasts for DELAY_LEN which is 50 ms. The built-in LED will turn on and off depending on the sequence being high or low. You can edit the value for ALARM_TIME if you want to increase or decrease the length of the alarm.
 
 ![image](https://user-images.githubusercontent.com/124391869/230804064-6f8e4b9a-0c95-471c-86d9-138acd5c4cde.png)
 
